@@ -35,6 +35,12 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[evals-101|Evals 101: Building, Testing, and Monitoring AI Systems]]
   — A practical guide to evaluating LLM applications: the three core primitives (tasks, datasets, scores), the 2×2 diagnostic matrix for calibrating tasks vs. scorers, offline experimentation vs. online span-level monitoring, and establishing the evaluation flywheel with human-in-the-loop triage.
 
+- [[spec-driven-development|Spec-Driven Development: The Discipline Behind Reliable AI Coding]]
+  — Moving beyond vibe coding: formalizing requirements via EARS/Gherkin specifications, the three maturity models (spec-first, spec-on-court, spec-as-source), structured four-phase agent workflows (Constitution → Specify → Plan → Tasks → Implement), and mitigating spec drift.
+
+- [[multi-agent-research-system|How We Built Our Multi-Agent Research System]]
+  — Production multi-agent architecture from Anthropic: orchestrator-worker delegation, search as context compression, token scaling economics (explaining 80% of BrowseComp variance), dual-layer parallelization, LLM-as-judge rubrics, and durable stateful execution.
+
 ## Raw sources
 
 - [[references/raw-effective-context-engineering-for-ai-agents|Raw: Effective Context Engineering]]
@@ -47,3 +53,5 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[references/raw-context-rot-is-a-harness-problem|Raw: Context Rot Is a Harness Problem]]
 - [[references/raw-turn-ai-agent-bugs-into-regression-tests|Raw: Turn AI Agent Bugs Into Regression Tests]]
 - [[references/raw-evals-101-doug-guthrie-braintrust|Raw: Evals 101 (Braintrust)]]
+- [[references/raw-spec-driven-development-the-discipline-behind-reliable-ai-coding|Raw: Spec-Driven Development]]
+- [[references/raw-multi-agent-research-system|Raw: Multi-Agent Research System]]
