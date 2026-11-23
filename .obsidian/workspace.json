@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "multi-agent-research-system.md",
+                "file": "index.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "multi-agent-research-system"
+              "title": "index"
             }
           }
         ]
@@ -190,18 +190,23 @@
   },
   "active": "162ed775952a45b0",
   "lastOpenFiles": [
+    "llm-cost-optimization.md",
     "index.md",
+    "references/raw-llm-cost-optimization.md",
+    "references/assets/raw-llm-cost-optimization/llm-cost-optimization-og.png",
+    "references/assets/raw-llm-cost-optimization",
+    "prompt-caching.md",
+    "multi-agent-research-system.md",
+    "turn-ai-agent-bugs-into-regression-tests.md",
     "references/raw-multi-agent-research-system.md",
     "spec-driven-development.md",
     "evals-101.md",
-    "turn-ai-agent-bugs-into-regression-tests.md",
     "references/raw-evals-101-doug-guthrie-braintrust.md",
     "references/raw-turn-ai-agent-bugs-into-regression-tests.md",
     "context-rot-is-a-harness-problem.md",
     "references/raw-context-rot-is-a-harness-problem.md",
     "effective-context-engineering.md",
     "references/raw-effective-harnesses-for-long-running-agents.md",
-    "prompt-caching.md",
     "references/raw-prompt-caching.md",
     "demystifying-evals-for-ai-agents.md",
     "references/raw-contextual-retrieval.md",
@@ -220,13 +225,10 @@
     "references/assets/raw-demystifying-evals-for-ai-agents/figure-2-eval-components.png",
     "references/assets/raw-demystifying-evals-for-ai-agents/figure-1-single-vs-multi-turn-eval.png",
     "references/assets/raw-demystifying-evals-for-ai-agents",
-    "references/raw-effective-context-engineering-for-ai-agents.md",
-    "().md",
     "references/assets/raw-effective-context-engineering-for-ai-agents/figure-1-prompt-vs-context-engineering.png",
     "references/assets/raw-effective-context-engineering-for-ai-agents/figure-2-calibrating-system-prompt.png",
     "references/assets/raw-effective-context-engineering-for-ai-agents",
     "references/assets",
-    "Based on Anthropic's Research Article.md",
     "references"
   ]
 }
