@@ -47,6 +47,9 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[ai-agent-loops|4 Types of AI Agent Loops: From Human-Led to Autonomous]]
   — The architectural spectrum of agentic autonomy: foundational Action-Observe-Adjust mechanics, the four loop archetypes (Interactive, Delegated, Scheduled, and Event-Driven), stopping condition delegation, and multi-agent reviewer exception handling.
 
+- [[jev-ai-model|What Is Jev? The AI Model That Doesn't Generate Text]]
+  — TypeSafe's non-generative System 1 AI architecture: evaluating concurrent structured queries without autoregressive text generation, probability calibration via RLCD (Reinforcement Learning for Calibrated Decisions), programmatic threshold routing, and hybrid System 1/2 orchestration.
+
 ## Raw sources
 
 - [[references/raw-effective-context-engineering-for-ai-agents|Raw: Effective Context Engineering]]
@@ -63,3 +66,4 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[references/raw-multi-agent-research-system|Raw: Multi-Agent Research System]]
 - [[references/raw-llm-cost-optimization|Raw: LLM Cost Optimization]]
 - [[references/raw-4-types-of-ai-agent-loops-from-human-led-to-autonomous|Raw: 4 Types of AI Agent Loops]]
+- [[references/raw-what-is-jev-the-ai-model-that-doesnt-generate-text|Raw: What Is Jev?]]
