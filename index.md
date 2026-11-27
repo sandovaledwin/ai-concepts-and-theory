@@ -44,6 +44,9 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[llm-cost-optimization|LLM Cost Optimization: 5 Levers That Cut API Spend 70-85%]]
   — Five architectural levers to reduce compounding agent API spend by 70–85%: dynamic model routing, verbatim context compaction (zero hallucination at 33k tok/s), prompt trimming and structured outputs, prefix caching (90% read discount), and asynchronous batching (up to 95% combined discount).
 
+- [[ai-agent-loops|4 Types of AI Agent Loops: From Human-Led to Autonomous]]
+  — The architectural spectrum of agentic autonomy: foundational Action-Observe-Adjust mechanics, the four loop archetypes (Interactive, Delegated, Scheduled, and Event-Driven), stopping condition delegation, and multi-agent reviewer exception handling.
+
 ## Raw sources
 
 - [[references/raw-effective-context-engineering-for-ai-agents|Raw: Effective Context Engineering]]
@@ -59,3 +62,4 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[references/raw-spec-driven-development-the-discipline-behind-reliable-ai-coding|Raw: Spec-Driven Development]]
 - [[references/raw-multi-agent-research-system|Raw: Multi-Agent Research System]]
 - [[references/raw-llm-cost-optimization|Raw: LLM Cost Optimization]]
+- [[references/raw-4-types-of-ai-agent-loops-from-human-led-to-autonomous|Raw: 4 Types of AI Agent Loops]]
