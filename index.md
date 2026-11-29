@@ -55,6 +55,9 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[introduction-to-neural-networks-and-deep-learning|Introduction to Neural Networks and Deep Learning]]
   — Foundations of modern deep learning: overcoming Polanyi's paradox and manual feature engineering, the "sensor + DL" paradigm, logistic regression as a 0-hidden-layer network, the mathematical necessity of nonlinear activations (ReLU), parameter counting mechanics, and architectural degrees of freedom.
 
+- [[training-deep-neural-networks|Training Deep Neural Networks]]
+  — Core mechanics of neural network optimization: formulating discrepancy via Binary Cross-Entropy (BCE) loss, gradient descent dynamics and learning rates, high-dimensional non-convex landscapes (saddle points vs. local minima), reverse-mode backpropagation on GPU hardware, and stochastic gradient descent (minibatch SGD/Adam) for scalable training.
+
 ## Raw sources
 
 - [[references/raw-effective-context-engineering-for-ai-agents|Raw: Effective Context Engineering]]
@@ -73,3 +76,4 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[references/raw-4-types-of-ai-agent-loops-from-human-led-to-autonomous|Raw: 4 Types of AI Agent Loops]]
 - [[references/raw-what-is-jev-the-ai-model-that-doesnt-generate-text|Raw: What Is Jev?]]
 - [[references/raw-1-introduction-to-neural-networks-and-deep-learning-training-deep-nns|Raw: Introduction to Neural Networks and Deep Learning]]
+- [[references/raw-2-training-deep-nns|Raw: Training Deep Neural Networks]]
