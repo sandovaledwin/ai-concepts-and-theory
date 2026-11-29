@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "cbf1833ce5c773ed",
+        "id": "fe5804c02848cba4",
         "type": "tabs",
         "children": [
           {
-            "id": "162ed775952a45b0",
+            "id": "f1ccfc3820731c16",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
                 "file": "index.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -188,12 +188,16 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "162ed775952a45b0",
+  "active": "f1ccfc3820731c16",
   "lastOpenFiles": [
+    "introduction-to-neural-networks-and-deep-learning.md",
+    "index.md",
+    "references/raw-1-introduction-to-neural-networks-and-deep-learning-training-deep-nns.md",
+    "ai-agent-loops.md",
+    "sign-up.md",
     "jev-ai-model.md",
     "references/raw-what-is-jev-the-ai-model-that-doesnt-generate-text.md",
-    "ai-agent-loops.md",
-    "index.md",
+    "evals-101.md",
     "contextual-retrieval.md",
     "references/raw-4-types-of-ai-agent-loops-from-human-led-to-autonomous.md",
     "multi-agent-research-system.md",
@@ -205,7 +209,6 @@
     "turn-ai-agent-bugs-into-regression-tests.md",
     "references/raw-multi-agent-research-system.md",
     "spec-driven-development.md",
-    "evals-101.md",
     "references/raw-evals-101-doug-guthrie-braintrust.md",
     "references/raw-turn-ai-agent-bugs-into-regression-tests.md",
     "context-rot-is-a-harness-problem.md",
@@ -215,9 +218,6 @@
     "references/raw-prompt-caching.md",
     "demystifying-evals-for-ai-agents.md",
     "references/raw-contextual-retrieval.md",
-    "prompt-engineering-openai.md",
-    "system-prompt-guide-with-examples.md",
-    "references/raw-prompt-engineering-openai.md",
     "agents",
     "references/assets/raw-demystifying-evals-for-ai-agents/figure-5-swiss-cheese-model.png",
     "references/assets/raw-demystifying-evals-for-ai-agents/figure-4-eval-creation-process.png",

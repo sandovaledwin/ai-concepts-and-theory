@@ -50,6 +50,11 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[jev-ai-model|What Is Jev? The AI Model That Doesn't Generate Text]]
   — TypeSafe's non-generative System 1 AI architecture: evaluating concurrent structured queries without autoregressive text generation, probability calibration via RLCD (Reinforcement Learning for Calibrated Decisions), programmatic threshold routing, and hybrid System 1/2 orchestration.
 
+# Neural Networks and Deep Learning
+
+- [[introduction-to-neural-networks-and-deep-learning|Introduction to Neural Networks and Deep Learning]]
+  — Foundations of modern deep learning: overcoming Polanyi's paradox and manual feature engineering, the "sensor + DL" paradigm, logistic regression as a 0-hidden-layer network, the mathematical necessity of nonlinear activations (ReLU), parameter counting mechanics, and architectural degrees of freedom.
+
 ## Raw sources
 
 - [[references/raw-effective-context-engineering-for-ai-agents|Raw: Effective Context Engineering]]
@@ -67,3 +72,4 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[references/raw-llm-cost-optimization|Raw: LLM Cost Optimization]]
 - [[references/raw-4-types-of-ai-agent-loops-from-human-led-to-autonomous|Raw: 4 Types of AI Agent Loops]]
 - [[references/raw-what-is-jev-the-ai-model-that-doesnt-generate-text|Raw: What Is Jev?]]
+- [[references/raw-1-introduction-to-neural-networks-and-deep-learning-training-deep-nns|Raw: Introduction to Neural Networks and Deep Learning]]
