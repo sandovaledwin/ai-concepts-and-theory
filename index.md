@@ -56,6 +56,9 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[agent-orchestration-patterns|7 Agent Orchestration Patterns Backed by Research]]
   — Seven research-backed multi-agent patterns to overcome the coordination tax: Builder-Verifier separation, independent work lanes, Best-of-N parallel search, Council of Models blind deliberation, specialized reviewer teams, verbatim delegation to eliminate middle-manager rot, and composite pipeline synthesis.
 
+- [[ontology-vs-taxonomy-vs-knowledge-graph-vs-semantic-layer|Ontology vs Taxonomy vs Knowledge Graph vs Semantic Layer: What's the Difference?]]
+  — Disambiguating the five semantic data architecture primitives: the rulebook (ontology) vs. scoreboard (knowledge graph) mental model, automated reasoning with W3C OWL, grounding probabilistic LLMs against schema guessing, and avoiding the four enterprise anti-patterns.
+
 # Neural Networks and Deep Learning
 
 - [[introduction-to-neural-networks-and-deep-learning|Introduction to Neural Networks and Deep Learning]]
@@ -85,3 +88,4 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[references/raw-7-agent-orchestration-patterns-backed-by-research|Raw: 7 Agent Orchestration Patterns]]
 - [[references/raw-1-introduction-to-neural-networks-and-deep-learning-training-deep-nns|Raw: Introduction to Neural Networks and Deep Learning]]
 - [[references/raw-2-training-deep-nns|Raw: Training Deep Neural Networks]]
+- [[references/raw-ontology-vs-taxonomy-vs-knowledge-graph-vs-semantic-layer-whats-the-difference|Raw: Ontology vs Taxonomy vs Knowledge Graph vs Semantic Layer]]
