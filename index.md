@@ -67,6 +67,15 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[training-deep-neural-networks|Training Deep Neural Networks]]
   — Core mechanics of neural network optimization: formulating discrepancy via Binary Cross-Entropy (BCE) loss, gradient descent dynamics and learning rates, high-dimensional non-convex landscapes (saddle points vs. local minima), reverse-mode backpropagation on GPU hardware, and stochastic gradient descent (minibatch SGD/Adam) for scalable training.
 
+# Cloud Infrastructure
+
+## AWS Cloud
+
+- [[aws-organizations-terminology-and-concepts|Terminology and Concepts for AWS Organizations]]
+  — Multi-account governance primitives in AWS: hierarchical tree structures (Root, OUs, accounts), authorization guardrails (principal-centric SCPs vs. resource-centric RCPs), declarative configuration policies, and operational separation via delegated administrator accounts.
+
+## Google Cloud
+
 ## Raw sources
 
 - [[references/raw-effective-context-engineering-for-ai-agents|Raw: Effective Context Engineering]]
@@ -89,3 +98,4 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[references/raw-1-introduction-to-neural-networks-and-deep-learning-training-deep-nns|Raw: Introduction to Neural Networks and Deep Learning]]
 - [[references/raw-2-training-deep-nns|Raw: Training Deep Neural Networks]]
 - [[references/raw-ontology-vs-taxonomy-vs-knowledge-graph-vs-semantic-layer-whats-the-difference|Raw: Ontology vs Taxonomy vs Knowledge Graph vs Semantic Layer]]
+- [[references/raw-terminology-and-concepts-for-aws-organizations|Raw: Terminology and Concepts for AWS Organizations]]
