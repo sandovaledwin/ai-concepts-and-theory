@@ -76,6 +76,9 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 
 ## Google Cloud
 
+- [[google-cloud-resource-hierarchy|Google Cloud Resource Hierarchy]]
+  — The parent-child governance model in Google Cloud: identity binding via Cloud Identity / Google Workspace, the four-tier hierarchy (Organization → Folders → Projects → Service Resources), centralized asset ownership, and policy inheritance mechanics.
+
 ## Raw sources
 
 - [[references/raw-effective-context-engineering-for-ai-agents|Raw: Effective Context Engineering]]
@@ -99,3 +102,4 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[references/raw-2-training-deep-nns|Raw: Training Deep Neural Networks]]
 - [[references/raw-ontology-vs-taxonomy-vs-knowledge-graph-vs-semantic-layer-whats-the-difference|Raw: Ontology vs Taxonomy vs Knowledge Graph vs Semantic Layer]]
 - [[references/raw-terminology-and-concepts-for-aws-organizations|Raw: Terminology and Concepts for AWS Organizations]]
+- [[references/raw-google-cloud-resource-hierarchy|Raw: Google Cloud Resource Hierarchy]]
