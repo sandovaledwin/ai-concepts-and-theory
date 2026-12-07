@@ -8,6 +8,9 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[ai-service-agencies|Stop Building Apps. YC Says Build This Instead]]
   — Why the next trillion-dollar AI opportunities are software companies operating as service firms: shifting from commoditized point apps to outcome ownership, exploiting the 6:1 enterprise labor-to-tool spend multiple, and deploying the five-step NEVSB framework (Niche, Edge, Validation, Buyer Signals, Supplier Decoupling).
 
+- [[saas-moats-in-2026|The Only SaaS Moats Left in 2026]]
+  — Why AI commoditization triggers simultaneous supply and demand shocks that render classic SaaS defensibility obsolete: analyzing the 10 economic attack vectors, the collapse of feature-based pricing, and the eight resilient moats (buyer trust, systems of record, permission to act, unchecked work, official certifications, multi-party coordination, compounding learning loops, and grueling operations) required to survive and retain institutional M&A multiples.
+
 ## Notes
 
 - [[effective-context-engineering|Effective Context Engineering for AI Agents]]
@@ -109,3 +112,4 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[references/raw-terminology-and-concepts-for-aws-organizations|Raw: Terminology and Concepts for AWS Organizations]]
 - [[references/raw-google-cloud-resource-hierarchy|Raw: Google Cloud Resource Hierarchy]]
 - [[references/raw-stop-building-apps-yc-says-build-this-instead|Raw: Stop Building Apps: Build AI Services Instead]]
+- [[references/raw-the-only-saas-moats-left-in-2026|Raw: The Only SaaS Moats Left in 2026]]
