@@ -3,6 +3,11 @@
 
 Notes on how AI agents are built and run: prompts, system prompts, context management, harnesses, and the theory behind them.
 
+## AI Business Ideas
+
+- [[ai-service-agencies|Stop Building Apps. YC Says Build This Instead]]
+  — Why the next trillion-dollar AI opportunities are software companies operating as service firms: shifting from commoditized point apps to outcome ownership, exploiting the 6:1 enterprise labor-to-tool spend multiple, and deploying the five-step NEVSB framework (Niche, Edge, Validation, Buyer Signals, Supplier Decoupling).
+
 ## Notes
 
 - [[effective-context-engineering|Effective Context Engineering for AI Agents]]
@@ -103,3 +108,4 @@ Notes on how AI agents are built and run: prompts, system prompts, context manag
 - [[references/raw-ontology-vs-taxonomy-vs-knowledge-graph-vs-semantic-layer-whats-the-difference|Raw: Ontology vs Taxonomy vs Knowledge Graph vs Semantic Layer]]
 - [[references/raw-terminology-and-concepts-for-aws-organizations|Raw: Terminology and Concepts for AWS Organizations]]
 - [[references/raw-google-cloud-resource-hierarchy|Raw: Google Cloud Resource Hierarchy]]
+- [[references/raw-stop-building-apps-yc-says-build-this-instead|Raw: Stop Building Apps: Build AI Services Instead]]

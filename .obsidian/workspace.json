@@ -190,6 +190,7 @@
   },
   "active": "f1ccfc3820731c16",
   "lastOpenFiles": [
+    "ai-service-agencies.md",
     "google-cloud-resource-hierarchy.md",
     "references/raw-google-cloud-resource-hierarchy.md",
     "aws-organizations-terminology-and-concepts.md",
@@ -219,7 +220,6 @@
     "references/assets/raw-llm-cost-optimization/llm-cost-optimization-og.png",
     "references/assets/raw-llm-cost-optimization",
     "prompt-caching.md",
-    "turn-ai-agent-bugs-into-regression-tests.md",
     "agents",
     "references/assets/raw-demystifying-evals-for-ai-agents/figure-5-swiss-cheese-model.png",
     "references/assets/raw-demystifying-evals-for-ai-agents/figure-4-eval-creation-process.png",
